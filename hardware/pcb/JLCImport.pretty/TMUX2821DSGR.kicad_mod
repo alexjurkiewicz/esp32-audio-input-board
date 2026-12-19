@@ -1,0 +1,160 @@
+(footprint "TMUX2821DSGR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TMUX2821 dual SPST beyond-the-supply analog switch, TI DSG0008A SON-8 2x2 mm with 0.9x1.6 mm exposed pad")
+	(property "Reference" "REF**"
+		(at 0 -2.025 0)
+		(layer "F.SilkS")
+		(uuid "ccf8c246-1458-4441-b765-b37f2ed2dd9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TMUX2821DSGR"
+		(at 0 2.025 0)
+		(layer "F.Fab")
+		(uuid "8e7e13d6-e474-4730-951a-df9575c288ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "53b8a8cc-61fe-434a-b071-dfeec23731e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4e717d4-da56-4cd2-a757-f83e5df8cdd1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.375 -1.025)
+		(end 1.375 1.025)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e294cb9a-d04b-4dae-a4a3-81ea05e0c253")
+	)
+	(fp_circle
+		(center -1.775 -0.75)
+		(end -1.625 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "670ff570-620c-4a52-ae75-2c0c8be816a3")
+	)
+	(fp_rect
+		(start -1.375 -1.025)
+		(end 1.375 1.025)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "73c33662-b19d-4ebc-9f07-53c5acbf37b1")
+	)
+	(fp_poly
+		(pts
+			(xy -1 -0.5) (xy -0.5 -1) (xy 1 -1) (xy 1 1) (xy -1 1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "60d11ba2-fa9a-4681-a9ca-6c4a414c937e")
+	)
+	(pad "" smd rect
+		(at 0 0)
+		(size 0.7 0.45)
+		(layers "F.Paste")
+		(uuid "05432cd2-ff19-4134-ba4d-fd69581ce18a")
+	)
+	(pad "1" smd rect
+		(at -0.95 -0.75)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "72ebb203-526f-4af5-8158-ba7de913f0ab")
+	)
+	(pad "2" smd rect
+		(at -0.95 -0.25)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "367cf7c8-d64c-479f-a745-e7c84ad1f1c2")
+	)
+	(pad "3" smd rect
+		(at -0.95 0.25)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "92471819-d11b-42fc-a380-1479d8043934")
+	)
+	(pad "4" smd rect
+		(at -0.95 0.75)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1fab680-30ac-445a-b260-964e6866d7e6")
+	)
+	(pad "5" smd rect
+		(at 0.95 0.75)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ee0e13c8-2d32-45a2-8c9f-6804c5f85e72")
+	)
+	(pad "6" smd rect
+		(at 0.95 0.25)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1f1d31e3-9382-46a3-8ef1-6555cd14a49b")
+	)
+	(pad "7" smd rect
+		(at 0.95 -0.25)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "345b081c-a2e4-4319-bcc1-cc8a4413ef22")
+	)
+	(pad "8" smd rect
+		(at 0.95 -0.75)
+		(size 0.55 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "535bf60d-a965-4616-b454-a360f54669e7")
+	)
+	(pad "9" smd rect
+		(at 0 0)
+		(size 0.9 1.6)
+		(property pad_prop_heatsink)
+		(layers "F.Cu" "F.Mask")
+		(uuid "66d37d6f-4a57-4388-8ae8-41cb0d014726")
+	)
+	(embedded_fonts no)
+)

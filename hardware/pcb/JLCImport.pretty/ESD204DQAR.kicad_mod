@@ -1,0 +1,193 @@
+(footprint "ESD204DQAR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "-40℃~+125℃ 0.55pF 10nA 3.6V 5.5A@8/20us 50W@8/20us 7.9V 8.5V Bidirectional ESD Four channels IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 USON-10(1x2.5) ESD and Surge Protection (TVS/ESD) ROHS")
+	(tags "C553132 ESD204DQAR Texas Instruments USON-10_L2.5-W1.0-P0.50-BL")
+	(property "Reference" "REF**"
+		(at 0 -1.682498 0)
+		(layer "F.SilkS")
+		(uuid "cc7ff49b-cc8b-45a3-b3bc-ea712bf020c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 1.682498 0)
+		(layer "F.Fab")
+		(uuid "37ed80dd-367e-4937-846b-ee5b2a5a2be9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "../datasheets/ESD204.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f7bd0e1-a2d9-4aa7-bfab-8f5174fd2794")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "-40℃~+125℃ 0.55pF 10nA 3.6V 5.5A@8/20us 50W@8/20us 7.9V 8.5V Bidirectional ESD Four channels IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 USON-10(1x2.5) ESD and Surge Protection (TVS/ESD) ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38b4496a-f680-492f-8ea9-b07592e901f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C553132"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "07805e62-4618-47be-ae05-d1bf64a0a852")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.326185 0.576224)
+		(end -1.326185 -0.576224)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40186ed3-5541-4bb8-ab18-aefbbf58173c")
+	)
+	(fp_line
+		(start 1.326185 -0.576224)
+		(end 1.326185 0.576224)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5075a54f-8cce-415e-a9ca-dd696f1efcf9")
+	)
+	(fp_circle
+		(center -1 1.019)
+		(end -0.9 1.019)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ec71baed-e472-4e8a-96ee-7ab33867b22a")
+	)
+	(fp_rect
+		(start -1.4 -0.85)
+		(end 1.4 0.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3393dfca-c58d-48e3-aa6d-c1422b5bcb7f")
+	)
+	(fp_circle
+		(center -1 0.9)
+		(end -0.9 0.9)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "95b8972b-b7db-4558-ad6b-1aa077407c35")
+	)
+	(pad "1" smd rect
+		(at -1 0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "29da1946-ef75-4185-8b7d-a387f2ddf789")
+	)
+	(pad "2" smd rect
+		(at -0.499872 0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6548b5e-c422-44ed-8b6d-e8f686f161a0")
+	)
+	(pad "3" smd rect
+		(at 0 0.4)
+		(size 0.4 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "18bb569b-c301-4a12-ae0a-c2a292637d7f")
+	)
+	(pad "4" smd rect
+		(at 0.500126 0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0708234a-9712-4c71-b85d-8346d7d2b042")
+	)
+	(pad "5" smd rect
+		(at 1 0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ac6d6cf6-4f83-47a1-b975-3254a8476d7d")
+	)
+	(pad "6" smd rect
+		(at 1 -0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "357fd788-b177-4dea-acaa-23b87242f11b")
+	)
+	(pad "7" smd rect
+		(at 0.500126 -0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d41e1ad4-5ce6-4961-b20d-d39f64246b55")
+	)
+	(pad "8" smd rect
+		(at 0 -0.4)
+		(size 0.4 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "522a26c7-77bf-4f72-a94d-6316f1bf4d13")
+	)
+	(pad "9" smd rect
+		(at -0.499872 -0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cffa668e-0bf2-4702-8685-de569f408cb9")
+	)
+	(pad "10" smd rect
+		(at -1 -0.4)
+		(size 0.2 0.565)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f7e745ad-4b04-49e2-8d6a-ebb65f1f3128")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/JLCImport.3dshapes/ESD204DQAR.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)
