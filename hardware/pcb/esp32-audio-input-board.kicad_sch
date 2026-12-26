@@ -5064,19 +5064,6 @@
 		)
 		(uuid "282214a4-a9ff-42ba-9ecf-d64769225962")
 	)
-	(text "TEST PADS"
-		(exclude_from_sim no)
-		(at 28.956 246.126 0)
-		(effects
-			(font
-				(size 3 3)
-				(thickness 0.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "384ddf5f-378e-4965-aa1a-c69ff292de9f")
-	)
 	(text "Plug-in Power (MICBIAS) switch\n\nBIAS_EN high = MICBIAS @ 2.75 V to TRS_L/TRS_R\nBIAS_EN low = MICBIAS off"
 		(exclude_from_sim no)
 		(at 161.798 233.68 0)
@@ -5243,12 +5230,6 @@
 		(uuid "38762c6e-4502-4189-8747-c617827d5480")
 	)
 	(junction
-		(at 64.77 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50a496a3-1872-4e52-aa97-c4182482a6ce")
-	)
-	(junction
 		(at 48.26 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5339,12 +5320,6 @@
 		(uuid "979b78b8-5e2e-4ccb-8eb8-65202e0ee838")
 	)
 	(junction
-		(at 92.71 204.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b9dae08-ca78-4223-9265-571bd89a65fb")
-	)
-	(junction
 		(at 82.55 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5411,22 +5386,10 @@
 		(uuid "dfe828af-9dfd-467d-b725-2196fc7824b2")
 	)
 	(junction
-		(at 82.55 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e0c593c9-9027-48f1-9624-44b1ede85f72")
-	)
-	(junction
 		(at 292.1 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3c2f2bd-7936-4672-aebe-0008f6050cb6")
-	)
-	(junction
-		(at 176.53 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e8ecb3b0-2410-499d-8969-93fe5a6d6a1b")
 	)
 	(junction
 		(at 48.26 55.88)
@@ -5465,12 +5428,20 @@
 		(uuid "15f0fc60-d8da-4d88-8f12-82afd676d3d1")
 	)
 	(no_connect
+		(at 326.39 76.2)
+		(uuid "16483b14-3280-4088-b21c-e0c2b6f7bead")
+	)
+	(no_connect
 		(at 48.26 68.58)
 		(uuid "1b6bc29e-6f5f-4af3-811c-9372d4f60ccd")
 	)
 	(no_connect
 		(at 326.39 96.52)
 		(uuid "2d277e9c-944d-484d-9358-cee8cfdd77f8")
+	)
+	(no_connect
+		(at 64.77 185.42)
+		(uuid "2dba5eea-1f75-4c34-a6f3-af83692181b9")
 	)
 	(no_connect
 		(at 295.91 86.36)
@@ -5489,6 +5460,10 @@
 		(uuid "3ef0ad47-cfb7-4989-af45-d8cb9ee77244")
 	)
 	(no_connect
+		(at 46.99 180.34)
+		(uuid "41e6c17f-71ec-40af-9e6b-a314e70fe3f5")
+	)
+	(no_connect
 		(at 264.16 185.42)
 		(uuid "53625f4a-c5d5-40a4-801b-a802ddba9216")
 	)
@@ -5499,6 +5474,10 @@
 	(no_connect
 		(at 48.26 71.12)
 		(uuid "5c8fb15f-60e8-477d-bcc7-5236ae09e382")
+	)
+	(no_connect
+		(at 82.55 185.42)
+		(uuid "5f6e1032-c86e-4d60-bd4a-5a5128d27935")
 	)
 	(no_connect
 		(at 295.91 68.58)
@@ -5623,26 +5602,6 @@
 			(type default)
 		)
 		(uuid "016ad32b-786c-4e3d-bb47-0ae510cff204")
-	)
-	(wire
-		(pts
-			(xy 59.69 180.34) (xy 59.69 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "031e7755-0f01-428a-99f3-21718ccc3fba")
-	)
-	(wire
-		(pts
-			(xy 46.99 180.34) (xy 59.69 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03834ec2-cfa4-4d24-8bf6-30a3d0ffb3ec")
 	)
 	(wire
 		(pts
@@ -5793,16 +5752,6 @@
 			(type default)
 		)
 		(uuid "18b9e4cd-4c53-41e0-aebf-5e2ddfc6de54")
-	)
-	(wire
-		(pts
-			(xy 90.17 204.47) (xy 92.71 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19fb5af5-e683-4175-8320-eb18c09fdd51")
 	)
 	(wire
 		(pts
@@ -6003,16 +5952,6 @@
 			(type default)
 		)
 		(uuid "36000031-92e0-4642-ba96-73584284402d")
-	)
-	(wire
-		(pts
-			(xy 82.55 185.42) (xy 82.55 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3613dfc9-5448-4346-a5a8-fe8a2844a52e")
 	)
 	(wire
 		(pts
@@ -6706,16 +6645,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 76.2) (xy 326.39 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a323a712-5b07-4b5a-8a9f-7cd881cabe5c")
-	)
-	(wire
-		(pts
 			(xy 27.94 81.28) (xy 25.4 81.28)
 		)
 		(stroke
@@ -6733,26 +6662,6 @@
 			(type default)
 		)
 		(uuid "a667dd3d-483c-4aa5-b5ad-f17390a6c9f9")
-	)
-	(wire
-		(pts
-			(xy 59.69 185.42) (xy 64.77 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a807c986-dd20-4d4d-9664-4374acec8d23")
-	)
-	(wire
-		(pts
-			(xy 64.77 185.42) (xy 82.55 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a84062be-8a36-4a1f-ada3-5e8e55a8a22a")
 	)
 	(wire
 		(pts
@@ -7073,16 +6982,6 @@
 			(type default)
 		)
 		(uuid "d9c1d164-3c51-4b9b-a963-a475d65ded86")
-	)
-	(wire
-		(pts
-			(xy 92.71 204.47) (xy 95.25 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db9eae51-a455-4d15-86b3-daed84df1af0")
 	)
 	(wire
 		(pts
@@ -7484,16 +7383,6 @@
 		)
 		(uuid "5649774c-dfe9-4f8c-be01-3718ade4d08f")
 	)
-	(label "USB_DP_CONN"
-		(at 80.01 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5a4ca26c-3214-462e-92bc-6b1e41f4ad7e")
-	)
 	(label "I2C_SDA"
 		(at 318.77 177.8 180)
 		(effects
@@ -7584,6 +7473,16 @@
 		)
 		(uuid "8ba2b6d7-f6af-4183-b679-2b6e8569ed96")
 	)
+	(label "USB_DM_CONN"
+		(at 80.01 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f1d62de-fadc-4a6f-ba65-46f6dcd2a9bb")
+	)
 	(label "ADC_IN1M"
 		(at 196.85 195.58 90)
 		(effects
@@ -7604,16 +7503,6 @@
 		)
 		(uuid "94078eab-5b11-47ec-87dd-faa06ed52b6c")
 	)
-	(label "USB_DM_CONN"
-		(at 80.01 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d1359b7-61f0-4efd-8a55-fcb8daa83c02")
-	)
 	(label "TAA_DREG"
 		(at 274.32 194.31 90)
 		(effects
@@ -7623,6 +7512,16 @@
 			(justify left bottom)
 		)
 		(uuid "a47b6d13-8041-44a9-88e8-4e30166c2cfb")
+	)
+	(label "USB_DP_CONN"
+		(at 80.01 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9006514-086c-4285-87e7-2c2e9c7bda4b")
 	)
 	(label "I2S_SDOUT"
 		(at 318.77 168.91 180)
@@ -7653,16 +7552,6 @@
 			(justify left bottom)
 		)
 		(uuid "cb555414-8547-4f06-a8c5-13c495abb6b5")
-	)
-	(label "JACK_RAW"
-		(at 48.26 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d671edf5-b708-4e5b-9284-320c2813341f")
 	)
 	(label "ADC_IN1P"
 		(at 165.1 182.88 0)
@@ -7723,26 +7612,6 @@
 			(justify left bottom)
 		)
 		(uuid "e82dbb0c-267f-44ae-9975-61e1a416017c")
-	)
-	(label "JACK_DETECT"
-		(at 95.25 204.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f76fbe54-235f-4446-bd66-e8949909f498")
-	)
-	(label "JACK_DETECT"
-		(at 367.03 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f80aebd8-13b5-4c17-bd52-607bc54bb08d")
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -11956,84 +11825,6 @@
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 92.71 212.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4cd081d6-8d82-459c-b001-e2e0d127a5f2")
-		(property "Reference" "#PWR053"
-			(at 92.71 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "306d6366-6e84-4a1b-b4d2-f75feaaf6706")
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -17661,151 +17452,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 92.71 208.28 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c65c7f1e-1cdf-48d8-b96d-60dad9b7b23b")
-		(property "Reference" "R8"
-			(at 90.17 205.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 92.71 208.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100 kΩ ±1% 125 mW 150 V thick-film resistor, 0805"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C149504"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F1003T5E"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "125mW"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "150V"
-			(at 92.71 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2902e246-0626-4be1-b5fb-dbfc3bf36e9c")
-		)
-		(pin "1"
-			(uuid "9087a0c7-3710-4692-8cdb-48f94bfbac1c")
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 207.01 200.66 0)
 		(unit 1)
@@ -18559,151 +18205,6 @@
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 86.36 204.47 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "db33fee3-1b85-41b2-8b0f-872bc204bfed")
-		(property "Reference" "R9"
-			(at 85.09 201.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 86.36 204.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 kΩ ±1% 125 mW 150 V thick-film resistor, 0805"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F1002T5E"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "125mW"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "150V"
-			(at 86.36 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef69bf05-10ce-4a62-b28b-df319b988aa9")
-		)
-		(pin "2"
-			(uuid "1016464e-e738-47de-b844-3932c8252c29")
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "R9")
 					(unit 1)
 				)
 			)
