@@ -13361,7 +13361,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -14799,7 +14799,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -15715,7 +15715,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -16105,7 +16105,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -16469,7 +16469,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -16766,7 +16766,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -16880,7 +16880,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -16994,7 +16994,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -17384,7 +17384,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)
@@ -18321,7 +18321,7 @@
 				(pins "1")
 			)
 		)
-		(attr smd board_only)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.65 0.65)

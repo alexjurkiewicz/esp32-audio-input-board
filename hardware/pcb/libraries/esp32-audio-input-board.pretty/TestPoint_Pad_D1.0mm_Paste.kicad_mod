@@ -4,7 +4,7 @@
   (layer "F.Cu")
   (descr "SMD test point, 1.0 mm round pad with solder paste for assembled OSP protection")
   (tags "test point probe paste smd")
-  (attr smd board_only exclude_from_pos_files exclude_from_bom)
+  (attr smd board_only exclude_from_pos_files exclude_from_bom dnp)
   (pad "1" smd circle (at 0 0) (size 1 1) (property pad_prop_testpoint) (layers "F.Cu" "F.Mask" "F.Paste"))
   (fp_rect (start -0.7000 -0.7000) (end 0.7000 0.7000) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
   (fp_rect
