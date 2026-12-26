@@ -321,15 +321,4 @@
 		(uuid "8ca20445-c748-4a88-b305-a931a201588d")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/JLCImport.3dshapes/TYPE-C-31-M-12.wrl"
-		(offset
-			(xyz 0 -2.45 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 180)
-		)
-	)
 )

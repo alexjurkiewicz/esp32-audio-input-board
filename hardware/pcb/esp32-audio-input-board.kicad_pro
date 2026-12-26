@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.5,
+          "height": 1.8,
+          "width": 0.9
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.508,
-          "corner_radius": 0.5,
+          "corner_radius": 0.1,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -62,9 +62,9 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.3,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.3,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|109682043|113012500|2cd82d55-24c9-4ba7-b0d2-d6e20be6ecd1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|112700000|130962500|ca5e2402-e422-43f1-96af-381df10e5009|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -202,7 +211,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
+          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -214,6 +223,7 @@
       ],
       "track_widths": [
         0.0,
+        0.15,
         0.2,
         0.4,
         0.6,
@@ -260,7 +270,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "A"
+      "sch_revision": "B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -672,7 +682,7 @@
           "group_by": false,
           "label": "LCSC",
           "name": "LCSC",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -684,6 +694,18 @@
           "group_by": false,
           "label": "AssemblyNote",
           "name": "AssemblyNote",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part",
+          "name": "Manufacturer Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Thermal_Design",
+          "name": "Thermal_Design",
           "show": false
         }
       ],
@@ -735,7 +757,7 @@
         "uuid": "8894c6db-7f28-4f01-8281-fff52284c872"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-10,#PWR16-17,#PWR20-23,#PWR26,#PWR31,#PWR34,#PWR40-41,#PWR43,#PWR49-68,BOOT1,C1-6,C9,C11,C13,C26-37,D1,D3,FB1,J1-2,R1-2,R6,R10,R13,R15,R17-19,RST1,TP1-3,U1-3",
+    "used_designators": "#FLG1-2,#PWR1-10,#PWR16-17,#PWR20-23,#PWR26,#PWR31-32,#PWR34,#PWR40-41,#PWR43,#PWR49-68,BOOT1,C1-6,C9,C11,C13,C26-37,D1,D3,FB1,J1-2,R1-2,R6,R10,R13,R15,R17-19,RST1,TP1-3,U1-3",
     "variants": []
   },
   "sheets": [

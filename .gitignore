@@ -6,3 +6,6 @@
 *.bck
 *.lck
 fp-info-cache
+hardware/pcb/.konnect/
+hardware/pcb/jlcpcb/
+_autosave-*

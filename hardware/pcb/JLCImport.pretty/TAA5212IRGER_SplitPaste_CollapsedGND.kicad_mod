@@ -294,15 +294,4 @@
 		(uuid "050b1ad2-dfb5-4af6-b86d-260719bbd78a")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/JLCImport.3dshapes/TAA5212IRGER.wrl"
-		(offset
-			(xyz 0 0 0.01)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )
