@@ -95,9 +95,20 @@
 		(layer "F.Fab")
 		(uuid "60d11ba2-fa9a-4681-a9ca-6c4a414c937e")
 	)
+	(fp_rect
+		(start -0.45 0.1)
+		(end 0.45 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "f96fe399-017e-48e9-ab56-8bf24a7ef0ad")
+	)
 	(pad "" smd rect
-		(at 0 0)
-		(size 0.7 0.45)
+		(at 0 -0.45)
+		(size 0.9 0.7)
 		(layers "F.Paste")
 		(uuid "05432cd2-ff19-4134-ba4d-fd69581ce18a")
 	)
