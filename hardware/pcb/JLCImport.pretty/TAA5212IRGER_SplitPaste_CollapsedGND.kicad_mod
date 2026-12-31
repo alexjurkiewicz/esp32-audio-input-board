@@ -150,7 +150,7 @@
 		(uuid "1f3584c4-2847-4a89-8b51-4a6a976ae996")
 	)
 	(pad "6" smd rect
-		(at -1.9 1.249807)
+		(at -1.9 1.25)
 		(size 0.6 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c3a449a2-f635-4c9c-8ed2-9ef62d431bd7")
@@ -174,7 +174,7 @@
 		(uuid "c9e14f43-18f5-4656-a14c-5f41c2108bcf")
 	)
 	(pad "10" smd rect
-		(at 0.249809 1.9 90)
+		(at 0.25 1.9 90)
 		(size 0.6 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "266c2075-77bf-434f-9136-2b5131d047ea")
@@ -192,7 +192,7 @@
 		(uuid "3221b30a-5bfc-40ad-a4bb-05b2b5e0694c")
 	)
 	(pad "13" smd rect
-		(at 1.9 1.249807 180)
+		(at 1.9 1.25 180)
 		(size 0.6 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d8583699-b513-4eac-b6b8-8c0402882e6d")
@@ -240,7 +240,7 @@
 		(uuid "40b72b11-44ec-4936-aeb8-c0b546dd1c80")
 	)
 	(pad "21" smd rect
-		(at 0.249809 -1.9 270)
+		(at 0.25 -1.9 270)
 		(size 0.6 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0d99589f-a300-47f1-ae81-6120bfc50d51")
@@ -270,13 +270,13 @@
 		(uuid "2283566c-9680-4c1e-9b82-63fa46561aeb")
 	)
 	(pad "25" smd rect
-		(at -1.725 1.724787)
+		(at -1.725 1.725)
 		(size 0.25 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a26c50b1-fa4a-43f1-b2a0-909e9ae3e00f")
 	)
 	(pad "25" smd rect
-		(at 0.000127 -0.000127)
+		(at 0 0)
 		(size 2.1 2.1)
 		(layers "F.Cu" "F.Mask")
 		(uuid "35a1b425-a9ce-4599-9989-5142afe6926b")
@@ -288,10 +288,21 @@
 		(uuid "cdc481a6-5022-41b2-a533-26940870d286")
 	)
 	(pad "25" smd rect
-		(at 1.725 1.724787)
+		(at 1.725 1.725)
 		(size 0.25 0.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "050b1ad2-dfb5-4af6-b86d-260719bbd78a")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

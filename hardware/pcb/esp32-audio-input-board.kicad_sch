@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "ESP32 Audio Input Board")
-		(date "2026-12-26")
-		(rev "B")
+		(date "2026-12-31")
+		(rev "C")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -396,6 +396,180 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27)
+						(xy -2.54 -1.27)
+						(xy 2.54 1.27)
+						(xy 2.54 -1.27)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27)
+						(xy 0 1.27)
+						(xy 0 -1.27)
+						(xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4525,6 +4699,191 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "esp32-audio-input-board:PRTR5V0U2F_revA"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PRTR5V0U2F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "../datasheets/PRTR5V0U2F.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PRTR5V0U2F_revA_0_1"
+				(rectangle
+					(start -10.16 -10.16)
+					(end 10.16 10.16)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "IO1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "IO2A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "IO2B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "IO1B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "esp32-audio-input-board:TAA5212_revC"
 			(pin_names
 				(offset 1.016)
@@ -6126,365 +6485,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_TVS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_TVS_0_1"
-				(polyline
-					(pts
-						(xy -2.54 1.27)
-						(xy -2.54 -1.27)
-						(xy 2.54 1.27)
-						(xy 2.54 -1.27)
-						(xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27)
-						(xy 0 1.27)
-						(xy 0 -1.27)
-						(xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0)
-						(xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_TVS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "esp32-audio-input-board:PRTR5V0U2F_revA"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PRTR5V0U2F"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "../datasheets/PRTR5V0U2F.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PRTR5V0U2F_revA_0_1"
-				(rectangle
-					(start -10.16 -10.16)
-					(end 10.16 10.16)
-					(stroke
-						(width 0.1)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "IO1A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "IO2A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "IO2B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "IO1B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 167.64 74.93)
@@ -6545,12 +6545,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "371b008c-e689-4a6f-b470-a4ed602b3b33")
-	)
-	(junction
-		(at 50.8 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5151cb18-7903-46b2-8933-8c802e99f489")
 	)
 	(junction
 		(at 48.26 58.42)
@@ -6655,18 +6649,6 @@
 		(uuid "b785c025-b7e1-49cd-bc6f-812bd6b490f9")
 	)
 	(junction
-		(at 48.26 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b7f4489f-ab9e-4e8f-a60e-efb87382476b")
-	)
-	(junction
-		(at 33.02 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca42a4ed-3475-4488-9c9a-aee93bbe2cb7")
-	)
-	(junction
 		(at 135.89 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6741,16 +6723,20 @@
 		(uuid "2d277e9c-944d-484d-9358-cee8cfdd77f8")
 	)
 	(no_connect
-		(at 295.91 86.36)
-		(uuid "2dd9e752-e534-4173-8518-e94a1910173c")
-	)
-	(no_connect
 		(at 326.39 83.82)
 		(uuid "3538d4ef-18f7-4d83-be96-30548003aba2")
 	)
 	(no_connect
 		(at 13.97 180.34)
 		(uuid "37c21f3e-9fac-4050-9cf6-50805610c40f")
+	)
+	(no_connect
+		(at 295.91 83.82)
+		(uuid "37f55767-7e02-4b85-958d-224cc04ccf5f")
+	)
+	(no_connect
+		(at 295.91 78.74)
+		(uuid "3c0b146f-ef06-4a06-a21b-bc2b21550166")
 	)
 	(no_connect
 		(at 295.91 71.12)
@@ -6777,6 +6763,10 @@
 		(uuid "6411642a-2a36-4530-b989-8b6459104a5f")
 	)
 	(no_connect
+		(at 46.99 177.8)
+		(uuid "68801943-967c-478b-902d-bf50c6967c7d")
+	)
+	(no_connect
 		(at 326.39 88.9)
 		(uuid "69ed420b-07c5-4b2d-8ec1-cc3b5967ceda")
 	)
@@ -6789,8 +6779,16 @@
 		(uuid "71495dd9-150f-43a6-86d6-378f2794934a")
 	)
 	(no_connect
+		(at 46.99 175.26)
+		(uuid "76544a31-f142-401f-b466-0d45de46ac97")
+	)
+	(no_connect
 		(at 326.39 81.28)
 		(uuid "82a24276-fee2-4ce8-b56f-6d9c079471de")
+	)
+	(no_connect
+		(at 295.91 101.6)
+		(uuid "95af0cfd-4f57-4451-827b-ae4834d8b159")
 	)
 	(no_connect
 		(at 295.91 99.06)
@@ -6799,6 +6797,10 @@
 	(no_connect
 		(at 46.99 185.42)
 		(uuid "a63e6bd4-501f-499f-9e20-0722066852b5")
+	)
+	(no_connect
+		(at 295.91 81.28)
+		(uuid "a7f2e51d-cac8-4f13-9fab-bb1226e89045")
 	)
 	(no_connect
 		(at 326.39 86.36)
@@ -6853,32 +6855,12 @@
 		(uuid "f67c4624-19d9-42a9-b20b-e1a500e915ef")
 	)
 	(no_connect
-		(at 295.91 78.74)
-		(uuid "3c0b146f-ef06-4a06-a21b-bc2b21550166")
-	)
-	(no_connect
-		(at 295.91 81.28)
-		(uuid "a7f2e51d-cac8-4f13-9fab-bb1226e89045")
-	)
-	(no_connect
-		(at 295.91 101.6)
-		(uuid "95af0cfd-4f57-4451-827b-ae4834d8b159")
-	)
-	(no_connect
 		(at 326.39 66.04)
 		(uuid "fd4e4efc-796c-4fd4-bb5d-99beb89ff01f")
 	)
 	(no_connect
-		(at 295.91 83.82)
-		(uuid "37f55767-7e02-4b85-958d-224cc04ccf5f")
-	)
-	(no_connect
-		(at 46.99 175.26)
-		(uuid "76544a31-f142-401f-b466-0d45de46ac97")
-	)
-	(no_connect
-		(at 46.99 177.8)
-		(uuid "68801943-967c-478b-902d-bf50c6967c7d")
+		(at 295.91 93.98)
+		(uuid "98229f2c-dca9-4e7c-a85f-3d7996c9b85e")
 	)
 	(wire
 		(pts
@@ -7110,17 +7092,6 @@
 			(type default)
 		)
 		(uuid "22916c3b-919e-4233-8ceb-6800dbfa8b22")
-	)
-	(wire
-		(pts
-			(xy 55.88 177.8)
-			(xy 55.88 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "244388d8-160a-4bd9-90d8-6e8346acb099")
 	)
 	(wire
 		(pts
@@ -7476,17 +7447,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 182.88)
-			(xy 48.26 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61a70724-5780-43f8-8f83-671d72d1a4ae")
-	)
-	(wire
-		(pts
 			(xy 295.91 63.5)
 			(xy 293.37 63.5)
 		)
@@ -7737,6 +7697,17 @@
 			(type default)
 		)
 		(uuid "8434f087-f06b-4383-85f8-3ea262ed680e")
+	)
+	(wire
+		(pts
+			(xy 46.99 180.34)
+			(xy 49.53 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84676aa2-86bc-4689-b785-9a9447ed5586")
 	)
 	(wire
 		(pts
@@ -8334,6 +8305,17 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 196.85)
+			(xy 245.11 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3da3ac1-fec9-488e-a829-87220447933e")
+	)
+	(wire
+		(pts
 			(xy 143.51 30.48)
 			(xy 130.81 30.48)
 		)
@@ -8342,6 +8324,17 @@
 			(type default)
 		)
 		(uuid "e4805e4f-6ff2-45f8-ad29-7fbd1bc34c18")
+	)
+	(wire
+		(pts
+			(xy 13.97 177.8)
+			(xy 11.43 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4df6d53-a66d-407d-9e8d-2284840e5cdd")
 	)
 	(wire
 		(pts
@@ -8532,6 +8525,17 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 177.8)
+			(xy 105.41 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcdcbcca-605b-4f8a-a976-832fd2034875")
+	)
+	(wire
+		(pts
 			(xy 229.87 142.24)
 			(xy 246.38 142.24)
 		)
@@ -8554,87 +8558,47 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 88.9)
-			(xy 295.91 88.9)
+			(xy 43.18 198.12)
+			(xy 48.26 198.12)
 		)
-		(uuid "1c12d833-9b83-4080-b4ce-0a40dc454e1c")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49804899-9270-4524-869b-9ab98a0e45df")
 	)
 	(wire
 		(pts
-			(xy 246.38 69.85)
-			(xy 246.38 69.85)
+			(xy 43.18 205.74)
+			(xy 48.26 205.74)
 		)
-		(uuid "c1eb431d-55d7-4e39-a60e-d55e6979579e")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6986716b-bc9d-420c-8886-d481821cdcd0")
 	)
 	(wire
 		(pts
-			(xy 252.73 69.85)
-			(xy 252.73 69.85)
+			(xy 60.96 198.12)
+			(xy 55.88 198.12)
 		)
-		(uuid "4e85be6d-1dd9-4cb8-9963-bf38b99403cd")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddfa0c3e-9bc9-4b5a-b222-e9bf0e2603c6")
 	)
 	(wire
 		(pts
-			(xy 295.91 88.9)
-			(xy 295.91 88.9)
+			(xy 60.96 205.74)
+			(xy 55.88 205.74)
 		)
-		(uuid "4520b312-b5b6-4f87-b83d-d79b7b26985e")
-	)
-	(wire
-		(pts
-			(xy 295.91 104.14)
-			(xy 295.91 104.14)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(uuid "c06d8686-df16-42df-868d-1de176025204")
-	)
-	(wire
-		(pts
-			(xy 326.39 63.5)
-			(xy 326.39 63.5)
-		)
-		(uuid "25f22710-9c7a-4ab4-98d3-539209ccb0d2")
-	)
-	(wire
-		(pts
-			(xy 88.9 110.49)
-			(xy 88.9 110.49)
-		)
-		(uuid "e0f7c91b-6fa9-48c1-8ed9-c38a23ff0b98")
-	)
-	(wire
-		(pts
-			(xy 63.5 110.49)
-			(xy 63.5 110.49)
-		)
-		(uuid "2c4a8622-b6c2-45a5-8b3c-b1a94ce75288")
-	)
-	(wire
-		(pts
-			(xy 13.97 177.8)
-			(xy 11.43 177.8)
-		)
-		(uuid "e4df6d53-a66d-407d-9e8d-2284840e5cdd")
-	)
-	(wire
-		(pts
-			(xy 46.99 180.34)
-			(xy 49.53 180.34)
-		)
-		(uuid "84676aa2-86bc-4689-b785-9a9447ed5586")
-	)
-	(wire
-		(pts
-			(xy 55.88 177.8)
-			(xy 105.41 177.8)
-		)
-		(uuid "fcdcbcca-605b-4f8a-a976-832fd2034875")
-	)
-	(wire
-		(pts
-			(xy 237.49 196.85)
-			(xy 245.11 196.85)
-		)
-		(uuid "e3da3ac1-fec9-488e-a829-87220447933e")
+		(uuid "49c116d9-dee4-4167-ab0e-a4400b705306")
 	)
 	(text "USB-C + LDOs"
 		(at 25.4 23.368 0)
@@ -8743,6 +8707,16 @@
 		)
 		(uuid "01e4f582-62b6-4fd9-b973-043dc35b2f27")
 	)
+	(label "I2C_SCL"
+		(at 246.38 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01e5d65f-3dd9-4ba4-80f5-67bb8cc3eef7")
+	)
 	(label "MICBIAS12"
 		(at 74.93 215.9 180)
 		(effects
@@ -8753,16 +8727,6 @@
 		)
 		(uuid "04399794-46b9-4b88-bc06-a5bef33c8f83")
 	)
-	(label "I2S_DOUT"
-		(at 247.65 168.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "07f5c426-4b12-4392-a860-903aa9c60aa4")
-	)
 	(label "USB_DP_CONN"
 		(at 367.03 72.39 180)
 		(effects
@@ -8772,6 +8736,16 @@
 			(justify right bottom)
 		)
 		(uuid "0838c1f4-9e82-442c-9131-62dcf3c57671")
+	)
+	(label "MICBIAS_SW_R"
+		(at 80.01 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a038885-6558-48e6-8e68-2f75f5798c9e")
 	)
 	(label "TRS_R"
 		(at 66.04 224.79 180)
@@ -8813,15 +8787,45 @@
 		)
 		(uuid "164c423b-354f-4014-aabd-5b24759df3c0")
 	)
-	(label "I2S_BCLK_ADC"
-		(at 350.52 154.94 0)
+	(label "USB_DM_CONN"
+		(at 63.5 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b7b295b-0eed-4b16-b194-28189ed3ed1e")
+	)
+	(label "USB_DP_CONN"
+		(at 104.14 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "230cd2c0-5ddb-4566-a226-d73c9816709d")
+	)
+	(label "USB_DP_CONN"
+		(at 88.9 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "16d53742-9274-483b-aaf5-b9b50a155695")
+		(uuid "26148544-fc56-44ca-9fcb-247ccfcb59a4")
+	)
+	(label "MICBIAS_SW_L"
+		(at 78.74 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c6da845-f11b-4990-b18c-fa70093a2169")
 	)
 	(label "MICBIAS12"
 		(at 114.3 218.44 0)
@@ -8833,6 +8837,16 @@
 		)
 		(uuid "41458cb5-d7bc-45f7-b201-de1e5af95f3d")
 	)
+	(label "TRS_R"
+		(at 38.1 224.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42f6d7a2-726d-4d18-b1d1-e72b17ce1257")
+	)
 	(label "TAA_CCLK"
 		(at 278.13 180.34 0)
 		(effects
@@ -8842,16 +8856,6 @@
 			(justify left bottom)
 		)
 		(uuid "44c7d053-5082-4185-9e18-eb24a7f6d276")
-	)
-	(label "I2S_LRCK_ADC"
-		(at 350.52 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45f7b58b-91e1-4aae-b27e-c910fcea2b3c")
 	)
 	(label "BIAS_EN"
 		(at 110.49 229.87 0)
@@ -8883,6 +8887,16 @@
 		)
 		(uuid "5649774c-dfe9-4f8c-be01-3718ade4d08f")
 	)
+	(label "USB_DM_CONN"
+		(at 48.26 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56e292c5-bf51-46e2-aa38-91a41abc3f96")
+	)
 	(label "I2C_SDA"
 		(at 281.94 177.8 180)
 		(effects
@@ -8903,15 +8917,15 @@
 		)
 		(uuid "5ff00cdf-df60-437f-bc5f-9d293388c85e")
 	)
-	(label "I2S_LRCK_ADC"
-		(at 237.49 104.14 0)
+	(label "MICBIAS_SW_L"
+		(at 102.87 220.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "63b220ec-d16e-42bb-906c-31c49de61083")
+		(uuid "695d1fa9-f713-49da-9547-f531383a6d27")
 	)
 	(label "I2C_SCL"
 		(at 281.94 175.26 180)
@@ -8922,6 +8936,16 @@
 			(justify right bottom)
 		)
 		(uuid "6c2dd893-b2df-4c12-9db3-f8a4559c2dd7")
+	)
+	(label "TRS_L"
+		(at 38.1 232.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "702d749a-813c-4eb5-956f-b17be4d4c00e")
 	)
 	(label "TAA_VREF"
 		(at 172.72 160.02 180)
@@ -8963,16 +8987,6 @@
 		)
 		(uuid "879639c9-5c3d-4983-87ed-9b3fb3ad686a")
 	)
-	(label "I2S_BCLK_ADC"
-		(at 367.03 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8ba2b6d7-f6af-4183-b679-2b6e8569ed96")
-	)
 	(label "USB_DM_CONN"
 		(at 80.01 55.88 180)
 		(effects
@@ -8992,16 +9006,6 @@
 			(justify left bottom)
 		)
 		(uuid "91c3626a-fe1a-454c-b7e1-6928879076ea")
-	)
-	(label "I2S_LRCK_ADC"
-		(at 281.94 165.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "94078eab-5b11-47ec-87dd-faa06ed52b6c")
 	)
 	(label "I2C_SDA"
 		(at 350.52 177.8 0)
@@ -9023,6 +9027,16 @@
 		)
 		(uuid "a47b6d13-8041-44a9-88e8-4e30166c2cfb")
 	)
+	(label "TRS_R"
+		(at 55.88 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a81fef2a-6f86-4cfc-b4b8-209ef82d50fa")
+	)
 	(label "USB_DP_CONN"
 		(at 80.01 58.42 180)
 		(effects
@@ -9032,256 +9046,6 @@
 			(justify right bottom)
 		)
 		(uuid "a9006514-086c-4285-87e7-2c2e9c7bda4b")
-	)
-	(label "I2S_SDOUT"
-		(at 281.94 168.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "be2a3df2-e48f-4aac-8fe5-32030ba4ddb6")
-	)
-	(label "USB_CC1"
-		(at 62.23 62.23 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c282e601-438e-41ac-896b-5103162e79db")
-	)
-	(label "TAA_CCLK"
-		(at 227.33 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c8c8e4d7-e282-465b-9dcb-7ecbaf934c4b")
-	)
-	(label "I2S_DOUT"
-		(at 350.52 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb365192-ef08-49e3-9a51-6c1eb09a9848")
-	)
-	(label "ADC_IN1P"
-		(at 128.27 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d77a6e34-e3fa-4f0f-9d58-a229ad999509")
-	)
-	(label "I2S_BCLK_ADC"
-		(at 281.94 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d9ccff76-0a1a-4af7-b9a4-b8248f64121e")
-	)
-	(label "BIAS_EN"
-		(at 237.49 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df19fb6b-6869-4dc1-8f5b-51fb65bc2e4a")
-	)
-	(label "I2S_LRCK_ESP"
-		(at 290.83 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e88b34f2-b959-4e26-9a24-7c7a609cd0b9")
-	)
-	(label "I2S_LRCK_ESP"
-		(at 295.91 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0f20c057-32e0-4ca6-a963-59b70633b6b4")
-	)
-	(label "I2S_BCLK_ESP"
-		(at 342.9 60.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "90339627-8d0d-40b9-a1fb-e15fd0db3569")
-	)
-	(label "I2S_BCLK_ESP"
-		(at 295.91 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2b9cb5c8-741c-4a3e-b20f-ca20585acf14")
-	)
-	(label "TRS_R"
-		(at 38.1 224.79 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "42f6d7a2-726d-4d18-b1d1-e72b17ce1257")
-	)
-	(label "TRS_L"
-		(at 38.1 232.41 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "702d749a-813c-4eb5-956f-b17be4d4c00e")
-	)
-	(label "MICBIAS_SW_L"
-		(at 78.74 194.31 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c6da845-f11b-4990-b18c-fa70093a2169")
-	)
-	(label "MICBIAS_SW_L"
-		(at 102.87 220.98 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "695d1fa9-f713-49da-9547-f531383a6d27")
-	)
-	(label "MICBIAS_SW_R"
-		(at 105.41 194.31 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea50d6b3-05a9-4a57-9910-89e69b598a9d")
-	)
-	(label "MICBIAS_SW_R"
-		(at 80.01 213.36 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0a038885-6558-48e6-8e68-2f75f5798c9e")
-	)
-	(label "I2S_SDOUT"
-		(at 295.91 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "33ae8b95-7ba1-4650-8f3f-b1986d069b96")
-	)
-	(label "I2C_SCL"
-		(at 246.38 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "01e5d65f-3dd9-4ba4-80f5-67bb8cc3eef7")
-	)
-	(label "I2C_SDA"
-		(at 252.73 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cea2e75a-1ee0-4a69-94da-c50605ca69c8")
-	)
-	(label "I2S_SDOUT"
-		(at 295.91 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "da489b0a-9c3a-47e8-83c9-6a0b8fca559b")
-	)
-	(label "I2C_SDA"
-		(at 295.91 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fd158322-a538-4231-b34b-81ecade3af17")
-	)
-	(label "I2C_SCL"
-		(at 326.39 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c79e6787-223d-4863-bfaf-e65e41c2a56a")
-	)
-	(label "USB_DM_CONN"
-		(at 88.9 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2d1cf22-a79d-43c8-adfd-31b9e983e2f6")
 	)
 	(label "USB_DP_CONN"
 		(at 63.5 110.49 180)
@@ -9293,45 +9057,75 @@
 		)
 		(uuid "b5385774-e242-4226-bebb-729c14676b97")
 	)
-	(label "USB_DM_CONN"
-		(at 63.5 105.41 180)
+	(label "USB_CC1"
+		(at 62.23 62.23 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1b7b295b-0eed-4b16-b194-28189ed3ed1e")
+		(uuid "c282e601-438e-41ac-896b-5103162e79db")
 	)
-	(label "USB_DP_CONN"
-		(at 88.9 105.41 0)
+	(label "I2C_SCL"
+		(at 326.39 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "26148544-fc56-44ca-9fcb-247ccfcb59a4")
+		(uuid "c79e6787-223d-4863-bfaf-e65e41c2a56a")
+	)
+	(label "TAA_CCLK"
+		(at 227.33 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8c8e4d7-e282-465b-9dcb-7ecbaf934c4b")
+	)
+	(label "I2C_SDA"
+		(at 252.73 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cea2e75a-1ee0-4a69-94da-c50605ca69c8")
 	)
 	(label "USB_DM_CONN"
-		(at 48.26 105.41 0)
+		(at 88.9 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "56e292c5-bf51-46e2-aa38-91a41abc3f96")
+		(uuid "d2d1cf22-a79d-43c8-adfd-31b9e983e2f6")
 	)
-	(label "USB_DP_CONN"
-		(at 104.14 105.41 180)
+	(label "ADC_IN1P"
+		(at 128.27 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "230cd2c0-5ddb-4566-a226-d73c9816709d")
+		(uuid "d77a6e34-e3fa-4f0f-9d58-a229ad999509")
+	)
+	(label "BIAS_EN"
+		(at 237.49 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df19fb6b-6869-4dc1-8f5b-51fb65bc2e4a")
 	)
 	(label "TRS_R"
 		(at 11.43 177.8 180)
@@ -9343,6 +9137,16 @@
 		)
 		(uuid "e636968c-9cc8-452b-8566-5f7fc5f27a00")
 	)
+	(label "MICBIAS_SW_R"
+		(at 105.41 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea50d6b3-05a9-4a57-9910-89e69b598a9d")
+	)
 	(label "TRS_R"
 		(at 49.53 180.34 0)
 		(effects
@@ -9353,15 +9157,195 @@
 		)
 		(uuid "fa465e69-fcfa-4466-839c-c4d99a81731b")
 	)
-	(label "TRS_R"
-		(at 55.88 177.8 0)
+	(label "I2C_SDA"
+		(at 295.91 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd158322-a538-4231-b34b-81ecade3af17")
+	)
+	(label "ADC_FILTER_L"
+		(at 48.26 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "a81fef2a-6f86-4cfc-b4b8-209ef82d50fa")
+		(uuid "42850372-0dbc-4817-a838-2e365e4a7a42")
+	)
+	(label "ADC_FILTER_L"
+		(at 115.57 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd0cdcda-3f53-4c5c-b54d-f64173ff6bb7")
+	)
+	(label "ADC_FILTER_R"
+		(at 55.88 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e4ff453-fa7e-4821-aadc-1546399a8c66")
+	)
+	(label "ADC_FILTER_R"
+		(at 115.57 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b575d2f-03ce-49d1-aff3-9ac8ef1cae10")
+	)
+	(label "I2S_TAA_BCLK_OUT"
+		(at 350.52 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "566f307e-1913-4b1f-8f41-1c33db56017f")
+	)
+	(label "I2S_TAA_BCLK_OUT"
+		(at 367.03 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af578b65-8c53-4b4d-b6f3-8d28fef040ec")
+	)
+	(label "I2S_TAA_BCLK_OUT"
+		(at 281.94 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f52fea6f-ec28-4e0d-bedc-5a44b19e5ac8")
+	)
+	(label "I2S_TAA_LRCK_OUT"
+		(at 350.52 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "157afdce-c1f6-4afe-9354-528f9d88c69d")
+	)
+	(label "I2S_TAA_LRCK_OUT"
+		(at 237.49 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "940754bf-5355-494a-9d06-7e15833241f3")
+	)
+	(label "I2S_TAA_LRCK_OUT"
+		(at 281.94 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3765f94d-3b4e-4786-8464-290a96809460")
+	)
+	(label "I2S_TAA_DOUT"
+		(at 247.65 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e55876d-e6da-4a06-ac67-b1b42f08ea5d")
+	)
+	(label "I2S_TAA_DOUT"
+		(at 350.52 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ecc08da-3688-4627-8f7a-5ad334e760a8")
+	)
+	(label "I2S_ESP_BCLK_IN"
+		(at 342.9 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "464c1607-98f8-4558-8f6a-2bb34dc062cf")
+	)
+	(label "I2S_ESP_BCLK_IN"
+		(at 295.91 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8d5df741-517b-43da-b96f-ed8c616f116e")
+	)
+	(label "I2S_ESP_LRCK_IN"
+		(at 290.83 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40bba1ed-e0e0-4500-aa77-21c863256716")
+	)
+	(label "I2S_ESP_LRCK_IN"
+		(at 295.91 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ea1cd82-c8bb-474f-9a26-093b255d3e3c")
+	)
+	(label "I2S_ESP_SDIN"
+		(at 281.94 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a77149fa-810c-4016-91e6-10173e13f25b")
+	)
+	(label "I2S_ESP_SDIN"
+		(at 295.91 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6c5978c-2749-4c39-87c5-5fa005655e65")
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -9552,7 +9536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9563,7 +9547,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2201242130_YAGEO-RT0402BRD071KL_C852624.pdf"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9574,7 +9558,7 @@
 				)
 			)
 		)
-		(property "Description" "1 kΩ ±0.1% 100 mW 75 V thin-film resistor, 0603"
+		(property "Description" "1 kΩ ±0.1% 62.5 mW 50 V thin-film resistor, 0402"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9585,7 +9569,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C110776"
+		(property "LCSC" "C852624"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9596,7 +9580,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071KL"
+		(property "MPN" "RT0402BRD071KL"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9618,7 +9602,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "62.5mW"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9640,11 +9624,29 @@
 				)
 			)
 		)
-		(property "Voltage" "75V"
+		(property "Voltage" "50V"
 			(at 111.76 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±25ppm/℃"
+			(at 111.76 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature" "-55℃~+155℃"
+			(at 111.76 182.88 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9955,6 +9957,118 @@
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 41.91 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0265425c-9a8d-461f-81a3-36757d83761f")
+		(property "Reference" "D5"
+			(at 41.91 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0C1BSF"
+			(at 41.91 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "esp32_audio_input_board:DSN0603-2"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "../datasheets/PESD5V0C1BSF.pdf"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.2 pF 5 V bidirectional single-line ESD diode, ±20 kV IEC 61000-4-2, DSN0603-2"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C477955"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD5V0C1BSFYL"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 41.91 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "580ef4c4-f6ed-4dba-8493-407959feac68")
+		)
+		(pin "2"
+			(uuid "4231734c-8840-4ad5-923a-cb8df52a98a3")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -10477,7 +10591,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 246.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10488,7 +10602,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 246.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10499,7 +10613,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 246.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10510,7 +10624,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 246.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10532,7 +10646,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 246.38 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10700,6 +10814,153 @@
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
 					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 245.11 200.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "08747552-ea87-4c17-9808-5ee1a9c91b28")
+		(property "Reference" "C31"
+			(at 245.745 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 245.745 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 nF TAA5212 DREG local bypass"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KB54PNC"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 245.11 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "11afe2d7-6fac-4ed4-9d7b-f78b37370cb1")
+		)
+		(pin "2"
+			(uuid "b5c4a52e-5b6c-4a53-b461-50d59f2c40ff")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -11141,7 +11402,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 260.35 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +11434,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
+		(property "Description" "5.1 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
 			(at 260.35 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11184,7 +11445,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C23186"
 			(at 260.35 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11195,7 +11456,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF5101T5E"
 			(at 260.35 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11298,7 +11559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11309,7 +11570,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0402FRNPO9BN221_C326765.pdf"
+		(property "Datasheet" ""
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11320,7 +11581,7 @@
 				)
 			)
 		)
-		(property "Description" "220 pF 50 V NP0 ±1% jack RF shunt capacitor"
+		(property "Description" "220 pF 50 V C0G ±1% 0201 RF shunt capacitor"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11331,7 +11592,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "NP0"
+		(property "Dielectric" "C0G"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11342,7 +11603,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C326765"
+		(property "LCSC" "C1864404"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11353,7 +11614,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402FRNPO9BN221"
+		(property "MPN" "GRM0335C1H221FA01D"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -11364,7 +11625,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Murata Electronics"
 			(at 55.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -12502,7 +12763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "JLCImport:TMUX2821DSGR"
+		(property "Footprint" "JLCImport:TMUX2821DSGR_SplitPaste"
 			(at 91.44 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -12745,7 +13006,7 @@
 				)
 			)
 		)
-		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 4 MB flash, 2 MB PSRAM, onboard antenna, SMD"
 			(at 311.15 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12756,7 +13017,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2913204"
+		(property "LCSC" "C2913203"
 			(at 311.15 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12767,7 +13028,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-S3-WROOM-1-N8R2"
+		(property "MPN" "ESP32-S3-WROOM-1-N4R2"
 			(at 311.15 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13212,6 +13473,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 45.72 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ca2b471-b841-4adc-b417-fa59ae200e53")
+		(property "Reference" "#PWR055"
+			(at 45.72 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "06362679-5519-4efd-ab43-e8cb59930640")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 237.49 146.05 0)
 		(unit 1)
@@ -13422,7 +13760,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13433,7 +13771,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13444,7 +13782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13455,7 +13793,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13477,7 +13815,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13723,7 +14061,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13734,7 +14072,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13745,7 +14083,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13756,7 +14094,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13778,7 +14116,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14435,7 +14773,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 107.95 233.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,7 +14805,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
+		(property "Description" "5.1 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
 			(at 107.95 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14478,7 +14816,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C23186"
 			(at 107.95 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14489,7 +14827,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF5101T5E"
 			(at 107.95 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16456,6 +16794,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 45.72 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "68fedcec-f6ab-4e50-935e-f89274ddfbd5")
+		(property "Reference" "#PWR056"
+			(at 45.72 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "05ca4c74-35a6-4171-a72f-b05405c167d2")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 118.11 69.85 90)
 		(unit 1)
@@ -16631,7 +17046,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16642,7 +17057,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0402FRNPO9BN221_C326765.pdf"
+		(property "Datasheet" ""
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16653,7 +17068,7 @@
 				)
 			)
 		)
-		(property "Description" "220 pF 50 V NP0 ±1% jack RF shunt capacitor"
+		(property "Description" "220 pF 50 V C0G ±1% 0201 RF shunt capacitor"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16664,7 +17079,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "NP0"
+		(property "Dielectric" "C0G"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16675,7 +17090,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C326765"
+		(property "LCSC" "C1864404"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16686,7 +17101,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402FRNPO9BN221"
+		(property "MPN" "GRM0335C1H221FA01D"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -16697,7 +17112,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Murata Electronics"
 			(at 48.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -17255,7 +17670,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF 50 V X5R capacitor for TAA5212 DREG bulk decoupling"
+		(property "Description" "10 µF 25 V X7R capacitor for TAA5212 DREG bulk decoupling"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17266,7 +17681,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17277,7 +17692,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17288,7 +17703,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17299,7 +17714,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17321,7 +17736,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 237.49 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17523,7 +17938,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 267.97 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17555,7 +17970,7 @@
 				)
 			)
 		)
-		(property "Description" "10 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
+		(property "Description" "5.1 kΩ ±1% 100 mW 75 V thick-film resistor, 0603"
 			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17566,7 +17981,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C23186"
 			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17577,7 +17992,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF5101T5E"
 			(at 267.97 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -18163,7 +18578,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 322.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18174,7 +18589,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 322.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18185,7 +18600,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 322.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18196,7 +18611,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 322.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -18218,7 +18633,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 322.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -19464,6 +19879,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 245.11 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a034678e-9be0-438a-97a7-48f156ec7a43")
+		(property "Reference" "#PWR072"
+			(at 245.11 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 245.11 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "54cc4c57-5f1c-4b8e-9666-72b11dfcf1fa")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 237.49 149.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19848,6 +20340,118 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 41.91 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "afa77234-a2be-47ff-93c2-dc4fc102b34a")
+		(property "Reference" "D6"
+			(at 41.91 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD5V0C1BSF"
+			(at 41.91 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "esp32_audio_input_board:DSN0603-2"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "../datasheets/PESD5V0C1BSF.pdf"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.2 pF 5 V bidirectional single-line ESD diode, ±20 kV IEC 61000-4-2, DSN0603-2"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C477955"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD5V0C1BSFYL"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 41.91 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "c864ea75-868b-4783-97af-1e2bf0b3e8a1")
+		)
+		(pin "1"
+			(uuid "508942ea-88bb-4cd0-8df9-af4e79c17590")
+		)
+		(instances
+			(project "esp32-audio-input-board"
+				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 134.62 54.61 0)
 		(unit 1)
@@ -20220,7 +20824,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20231,7 +20835,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20242,7 +20846,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20253,7 +20857,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20275,7 +20879,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20624,7 +21228,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20635,7 +21239,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2201242130_YAGEO-RT0402BRD071KL_C852624.pdf"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20646,7 +21250,7 @@
 				)
 			)
 		)
-		(property "Description" "1 kΩ ±0.1% 100 mW 75 V thin-film resistor, 0603"
+		(property "Description" "1 kΩ ±0.1% 62.5 mW 50 V thin-film resistor, 0402"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20657,7 +21261,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C110776"
+		(property "LCSC" "C852624"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20668,7 +21272,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071KL"
+		(property "MPN" "RT0402BRD071KL"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20690,7 +21294,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "62.5mW"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20712,11 +21316,29 @@
 				)
 			)
 		)
-		(property "Voltage" "75V"
+		(property "Voltage" "50V"
 			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±25ppm/℃"
+			(at 111.76 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature" "-55℃~+155℃"
+			(at 111.76 177.8 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22174,7 +22796,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C440198"
+		(property "LCSC" "C3039694"
 			(at 185.42 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22185,7 +22807,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61H106KE43L"
+		(property "MPN" "CL21B106KAYQNNE"
 			(at 185.42 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22196,7 +22818,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 185.42 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22207,7 +22829,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 185.42 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22229,7 +22851,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "25V"
 			(at 185.42 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22822,7 +23444,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "../datasheets/Sunlord-GZ1608-Ferrite-Bead.pdf"
+		(property "Datasheet" "datasheets/C85830.pdf"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22833,7 +23455,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "600 Ω @ 100 MHz ±25% ferrite bead, 1.0 Ω max DCR, 200 mA, 0603"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22844,7 +23466,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1002"
+		(property "LCSC" "C85830"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22855,7 +23477,7 @@
 				)
 			)
 		)
-		(property "MPN" "GZ1608D601TF"
+		(property "MPN" "BLM18HG601SN1D"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22866,7 +23488,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord"
+		(property "Manufacturer" "Murata Electronics"
 			(at 106.68 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -22893,7 +23515,43 @@
 				)
 			)
 		)
-	)
+	
+		(property "Current" "200mA"
+			(at 106.68 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DCR" "1.0Ω max"
+			(at 106.68 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance" "600Ω@100MHz"
+			(at 106.68 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±25%"
+			(at 106.68 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 77.47 25.4 0)
@@ -24191,206 +24849,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 41.91 224.79 0)
+		(lib_id "Device:C")
+		(at 43.18 201.93 0)
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0265425c-9a8d-461f-81a3-36757d83761f")
-		(property "Reference" "D5"
-			(at 41.91 222.25 0)
+		(uuid "88cbe856-5a44-4505-9cb2-270d9558f875")
+		(property "Reference" "C32"
+			(at 43.815 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "PESD5V0C1BSF"
-			(at 41.91 227.33 0)
+		(property "Value" "15pF"
+			(at 43.815 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "esp32_audio_input_board:DSN0603-2"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "../datasheets/PESD5V0C1BSF.pdf"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.2 pF 5 V bidirectional single-line ESD diode, ±20 kV IEC 61000-4-2, DSN0603-2"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C477955"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PESD5V0C1BSFYL"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Nexperia"
-			(at 41.91 224.79 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 41.91 232.41 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "afa77234-a2be-47ff-93c2-dc4fc102b34a")
-		(property "Reference" "D6"
-			(at 41.91 229.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PESD5V0C1BSF"
-			(at 41.91 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "esp32_audio_input_board:DSN0603-2"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "../datasheets/PESD5V0C1BSF.pdf"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.2 pF 5 V bidirectional single-line ESD diode, ±20 kV IEC 61000-4-2, DSN0603-2"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C477955"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PESD5V0C1BSFYL"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Nexperia"
-			(at 41.91 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 45.72 224.79 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2ca2b471-b841-4adc-b417-fa59ae200e53")
-		(property "Reference" "#PWR055"
-			(at 45.72 231.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 224.79 0)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 43.18 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24399,7 +24884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 224.79 0)
+			(at 43.18 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24407,8 +24892,62 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 224.79 0)
+		(property "Description" "15 pF 25 V C0G ±1% 0201 RF shunt capacitor"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C668337"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1E150FA01D"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 43.18 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 43.18 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24419,68 +24958,7 @@
 		(instances
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 45.72 232.41 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "68fedcec-f6ab-4e50-935e-f89274ddfbd5")
-		(property "Reference" "#PWR056"
-			(at 45.72 238.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 236.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 232.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "#PWR056")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -24488,14 +24966,14 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 245.11 200.66 0)
+		(at 60.96 201.93 0)
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "08747552-ea87-4c17-9808-5ee1a9c91b28")
-		(property "Reference" "C31"
-			(at 245.745 198.12 0)
+		(uuid "800e28f8-2def-41cc-abe7-9b3a98ef7e53")
+		(property "Reference" "C33"
+			(at 61.595 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24503,8 +24981,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 245.745 203.2 0)
+		(property "Value" "15pF"
+			(at 61.595 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24512,8 +24990,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 245.11 200.66 0)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24522,7 +25000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 200.66 0)
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24530,8 +25008,8 @@
 				)
 			)
 		)
-		(property "Description" "100 nF TAA5212 DREG local bypass"
-			(at 245.11 200.66 0)
+		(property "Description" "15 pF 25 V C0G ±1% 0201 RF shunt capacitor"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24539,8 +25017,8 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 245.11 200.66 0)
+		(property "Dielectric" "C0G"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24548,8 +25026,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
-			(at 245.11 200.66 0)
+		(property "LCSC" "C668337"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24557,8 +25035,8 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 245.11 200.66 0)
+		(property "MPN" "GRM0335C1E150FA01D"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24566,8 +25044,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 245.11 200.66 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24575,8 +25053,8 @@
 				)
 			)
 		)
-		(property "Tolerance" "±10%"
-			(at 245.11 200.66 0)
+		(property "Tolerance" "±1%"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24584,8 +25062,8 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 245.11 200.66 0)
+		(property "Voltage" "25V"
+			(at 60.96 201.93 0)
 			(hide yes)
 			(effects
 				(font
@@ -24596,68 +25074,7 @@
 		(instances
 			(project "esp32-audio-input-board"
 				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 245.11 204.47 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a034678e-9be0-438a-97a7-48f156ec7a43")
-		(property "Reference" "#PWR072"
-			(at 245.11 210.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 245.11 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 245.11 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-audio-input-board"
-				(path "/8894c6db-7f28-4f01-8281-fff52284c872"
-					(reference "#PWR072")
+					(reference "C33")
 					(unit 1)
 				)
 			)

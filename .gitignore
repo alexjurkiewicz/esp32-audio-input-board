@@ -8,4 +8,5 @@
 fp-info-cache
 hardware/pcb/.konnect/
 hardware/pcb/jlcpcb/
+firmware/.esphome/
 _autosave-*
